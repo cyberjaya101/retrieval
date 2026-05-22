@@ -1,0 +1,39 @@
+# RAG Document Q&A — dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core LangChain (1.x) ────────────────────────────────────────────────────
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-classic          # provides RetrievalQA
+
+# ── LangChain integration packages ──────────────────────────────────────────
+langchain-huggingface      # HuggingFaceEmbeddings
+langchain-chroma           # Chroma vector store
+langchain-ollama           # OllamaLLM
+
+# ── Embeddings ──────────────────────────────────────────────────────────────
+sentence-transformers
+huggingface-hub
+
+# ── Vector store ────────────────────────────────────────────────────────────
+chromadb
+
+# ── PDF loading ─────────────────────────────────────────────────────────────
+pypdf
+
+# ── UI ──────────────────────────────────────────────────────────────────────
+streamlit
+
+# ── ML / numeric ────────────────────────────────────────────────────────────
+torch
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+python-dotenv
+
+# ── Dev / sample PDF generation ─────────────────────────────────────────────
+reportlab
+
+# ── Tests ───────────────────────────────────────────────────────────────────
+pytest

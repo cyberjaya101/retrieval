@@ -1,0 +1,8 @@
+[server]
+fileWatcherType = "poll"   # avoids the torchvision watcher noise
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "error"            # suppress the transformers __path__ flood
